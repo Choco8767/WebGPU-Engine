@@ -1,0 +1,8 @@
+{
+    "dependencies": [
+        "dawn",
+        "flecs",
+        "glm",
+        "sdl3"
+    ]
+}
